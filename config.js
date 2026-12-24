@@ -19,7 +19,7 @@ window.camarasConfig = [
     { 
         nombre: "San Antonio", 
         tipo: "youtube", 
-        enlace: "https://www.youtube.com/live/pobB4JkToSo?si=4GlV0h75GNgxpUeW" 
+        enlace: "https://www.youtube.com/live/C6x5KQnE3Nc?si=IGGsuxRXj2nGSuR2" 
     },
     { 
         nombre: "Cartagenas", 
