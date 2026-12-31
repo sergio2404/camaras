@@ -14,7 +14,7 @@ window.camarasConfig = [
     { 
         nombre: "Viña del Mar", 
         tipo: "youtube", 
-        enlace: "https://www.youtube.com/live/Bvm7S1sWBtE?si=dH16hkzndkSaOhL0" 
+        enlace: "https://www.youtube.com/live/zLJQAeaTN2A?si=zAjqMzITyk61n-XM" 
     },
     { 
         nombre: "San Antonio", 
@@ -29,12 +29,12 @@ window.camarasConfig = [
     { 
         nombre: "El Quisco", 
         tipo: "youtube", 
-        enlace: "https://www.youtube.com/live/-00O2v1c24A?si=IiCEdQV7tp8UX7R3" 
+        enlace: "https://www.youtube.com/live/iROD4-rLed0?si=MJsKJ3NKO6GxW-cH" 
     },
     { 
         nombre: "Llolleo", 
         tipo: "youtube", 
-        enlace: "https://www.youtube.com/watch?v=U9YCYQe-VvE" 
+        enlace: "https://www.youtube.com/live/mj7ftb8YGHU?si=FYfRgnXKcZo1Oq-y" 
     },
     { 
         nombre: "Coquimbo (Cámara 1)", 
